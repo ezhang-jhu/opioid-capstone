@@ -1,0 +1,22 @@
+GenAI disclosure
+
+1. Tool: Claude (Anthropic), Claude Opus 5.5, in the Claude desktop app.
+
+2. How I used it: I built this project step by step with Claude.
+I chose the topic and dataset (ARCOS opioid data from HW4), ran all of the
+cleaning, analysis, and modeling in my own Colab notebook, and checked each
+output before moving on. Claude corrected my code and explained the errors line by
+line; I ran and tested it, fixed new errors as they came up (e.g., cells run out
+of order), and built the Streamlit app in my own folder. I made the design
+decisions (purple theme, sidebar instructions, which sections to include),
+set up the app in JupyterLab and Terminal, and published the repo on GitHub.
+Claude also converted my app.py to a plain Python file when Jupyter saved it
+in notebook format.
+
+3. Checks and corrections: During cleaning I found that 27 county-years could
+not be matched to population data (Montgomery Co., AR is missing from the
+census file; 2 Alaska boroughs changed codes), so I dropped them and
+documented why. My first regression had a very large condition number and
+didn't account for each county appearing 9 times, so I centered the year
+variable and used clustered standard errors. I confirmed the app's results
+match my Colab analysis (R² = 0.08 and 0.29).
