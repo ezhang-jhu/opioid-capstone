@@ -1,9 +1,11 @@
 # Opioid Pills Shipped per Person in US Counties, 2006-2014
 
 Emily Zhang
+
 Biomedical Data Science (EN.585.771), Capstone Project
 
 Live app: https://ezhang-opioid-capstone.streamlit.app
+
 Video: [VIDEO LINK HERE]
 
 ## About
