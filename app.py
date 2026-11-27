@@ -128,7 +128,7 @@ st.markdown(f"""
 - Each ~2.7× increase in density predicts **{m1.params['log_density']:.1f} more pills per person** (Model 1).
 """)
 
-st.subheader("Try it: predict pills per person")
+st.subheader("Predict pills per person")
 p1, p2, p3 = st.columns(3)
 p_state = p1.selectbox("State", states, index=states.index("WV"))
 p_density = p2.number_input("People per square mile", min_value=1.0, max_value=70000.0, value=100.0)
