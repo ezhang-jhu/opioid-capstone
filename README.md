@@ -6,7 +6,9 @@ Biomedical Data Science (EN.585.771), Capstone Project
 
 Live app: https://ezhang-opioid-capstone.streamlit.app
 
-Video: [VIDEO LINK HERE]
+Video: https://drive.google.com/file/d/1D9cLWt1r0u7uIQh4S5vSf6L2khOTEnk6/view?usp=sharing
+
+Slide deck: https://docs.google.com/presentation/d/1SmuVY1vvQEkohvjNEqo24dKqsUJRSbFHyDhNgLiE-cs/edit?usp=sharing
 
 ## About
 
