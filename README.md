@@ -35,7 +35,7 @@ To run it locally: `pip install -r requirements.txt` and then `streamlit run app
 ## Findings
 
 - Nationally, pills per person went from 27.5 in 2006 up to 40.6 in 2011, then dropped to 37.0 by 2014.
-- The highest counties are mostly in Appalachia (WV, KY, TN), with some in Nevada and Oregon. West Virginia was about 25-30 pills per person above the US average every year.
+- The highest counties are mostly in Appalachia (WV, KY, TN), with some in Nevada and Oregon. West Virginia was about 25-35 pills per person above the US average every year.
 - A regression using population density and year only explained 8% of the variation (R² = 0.08). Adding state brought it up to 29% (R² = 0.29), so where a county is matters more than how rural it is. I centered the year variable and clustered standard errors by county because each county shows up 9 times.
 
 ## Limitations
